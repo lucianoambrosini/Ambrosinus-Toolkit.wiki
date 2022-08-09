@@ -53,3 +53,5 @@ I decoded the Ladybug/Honeybee (LB/HB) code and extracted the RGB values so thro
 <img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/08/LB_Gradients.png" width="60%" height="60%">
 
 <img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/08/LB-HB_showoff.png" width="60%" height="60%">
+
+**Copy&Paste the [XML Gradients Libraries](https://github.com/lucianoambrosini/Ambrosinus-Toolkit/tree/main/Display_components/XML%20gradient%20library) files in the folder indicated above**
