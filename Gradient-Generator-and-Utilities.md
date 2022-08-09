@@ -5,7 +5,7 @@ It is a gradient generator that allows the user to setup custom colours (at left
 
 
 ### GradientDecod
-It allows the user to deconstruct partially the gradient component (only useful info for this scope) and simplify the number of the grip points. Main output: grips count, source RGB value (from gradient that you want to simplify) and target RGB value (after simplification - you set up the number of grip points). This component easily reduces the number of grips that come from the Matlab gradient library (~33) in whatever number you prefer.
+It allows the user to deconstruct partially the gradient component (only useful info for this scope) and simplify the number of the grip points. Main output: grips count, source RGB value (from gradient that you want to simplify) and target RGB value (after simplification - you set up the number of grip points). This component easily reduces the number of grips that come from the Matlab gradient library (~33) in whatever number you prefer. About this library have a look at [this discussion on LinkedIn](https://bit.ly/3BSH2EX)
 
 <img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/08/GradDecod_comp.png" width="60%" height="60%">
 
