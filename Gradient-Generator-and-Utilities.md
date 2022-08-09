@@ -24,6 +24,9 @@ You can set up a custom colour and a custom number of grip points directly from 
 <img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/08/HEXtoRGB.png" width="60%" height="60%">
 
 
+**Install the [GradientGen.gha](https://github.com/lucianoambrosini/Ambrosinus-Toolkit/tree/main/Display_components) file in Grasshopper Libraries folder for using the components above in your personal projects.**
+
+
 
 
 
@@ -37,6 +40,8 @@ You can set up custom colours and the number of grip points easily and in a very
 
 <img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/08/CZtoRGB.png" width="60%" height="60%">
 
+
+**Install the [LA_CZGradDecod.ghuser](https://github.com/lucianoambrosini/Ambrosinus-Toolkit/tree/main/Display_components) file in Grasshopper UserObjects folder for using the component above in your personal projects.**
 
 
 ### Dulcis in fundo! Just for Environmental Designers and Ladybug/Honeybee users ;)
