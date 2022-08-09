@@ -1,35 +1,36 @@
 ### GradientGen
 It is a gradient generator that allows the user to setup custom colours (at left/right of the grips), custom grip points position, linear interpolation to make the colours transition smoother, lock option prevents Gradient component from editing, sliding the single RGB value of the custom gradient and finally, by baking action you can add your own gradient directly on the canvas.
 
-<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/08/GradGen_comp.png" width="50%" height="50%">
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/08/GradGen_comp.png" width="70%" height="70%">
 
 
 ### GradientDecod
 It allows the user to deconstruct partially the gradient component (only useful info for this scope) and simplify the number of the grip points. Main output: grips count, source RGB value (from gradient that you want to simplify) and target RGB value (after simplification - you set up the number of grip points). This component easily reduces the number of grips that come from the Matlab gradient library (~33) in whatever number you prefer.
 
-<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/08/GradDecod_comp.png" width="50%" height="50%">
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/08/GradDecod_comp.png" width="60%" height="60%">
 
 
 
+_Surfing the web I found valid free gradient generators, why not use them to generate captivating colour gradients?_
 
 
-
-At this second point I thought: Surfing the web I found valid free gradient generators, why not use them to generate captivating colour gradients?
-
-Path A
-
-From this site: https://colordesigner.io/gradient-generator
+### Path A
+**From this site:** [https://colordesigner.io/gradient-generator](https://colordesigner.io/gradient-generator)
 
 You can set up a custom colour and a custom number of grip points directly from your browser. The second step consists in converting HEX values to RGB so you can pass these values in GradientGen Component that easily generates your gradient as shown on the web - WYSIWYG (What You See Is What You Get).
 
-[su_image_carousel source="media: 7101,7099" limit="1" controls_style="light" crop="16:9" columns="2" align="center" link="lightbox"]
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/08/Colordesigner.png" width="60%" height="60%">
+
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/08/HEXtoRGB.png" width="60%" height="60%">
 
 
 
 
-Path B
 
-From this site: https://www.colorzilla.com/gradient-editor/
+
+### Path B
+
+**From this site:** [https://www.colorzilla.com/gradient-editor/](https://www.colorzilla.com/gradient-editor/)
 
 You can set up custom colours and the number of grip points easily and in a very similar way you do it with a Grasshopper component (I mean sliding the grip pints, for instance). The second step, here, is a simple Copy&Paste action of the text automatically generated from the ColorZilla web application - pay attention to set "rgb" value at the bottom of the text-box window. Paste this text into CZGradDecod Component and, finally, pass the RGB values and Grip positions in GradientGen Component that easily generates your gradient as shown on the web - WYSIWYG (What You See Is What You Get).
 
