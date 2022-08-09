@@ -17,7 +17,7 @@ _Surfing the web I found valid free gradient generators, why not use them to gen
 ### Path A
 **From this site:** [https://colordesigner.io/gradient-generator](https://colordesigner.io/gradient-generator)
 
-You can set up a custom colour and a custom number of grip points directly from your browser. The second step consists in converting HEX values to RGB so you can pass these values in GradientGen Component that easily generates your gradient as shown on the web - WYSIWYG (What You See Is What You Get).
+You can set up a custom colour and a custom number of grip points directly from your browser. The second step consists in converting HEX values to RGB so you can pass these values in GradientGen Component that easily generates your gradient as shown on the web - _WYSIWYG (What You See Is What You Get)_.
 
 <img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/08/Colordesigner.png" width="60%" height="60%">
 
@@ -29,21 +29,22 @@ You can set up a custom colour and a custom number of grip points directly from 
 
 
 ### Path B
-
 **From this site:** [https://www.colorzilla.com/gradient-editor/](https://www.colorzilla.com/gradient-editor/)
 
-You can set up custom colours and the number of grip points easily and in a very similar way you do it with a Grasshopper component (I mean sliding the grip pints, for instance). The second step, here, is a simple Copy&Paste action of the text automatically generated from the ColorZilla web application - pay attention to set "rgb" value at the bottom of the text-box window. Paste this text into CZGradDecod Component and, finally, pass the RGB values and Grip positions in GradientGen Component that easily generates your gradient as shown on the web - WYSIWYG (What You See Is What You Get).
+You can set up custom colours and the number of grip points easily and in a very similar way you do it with a Grasshopper component (I mean sliding the grip pints, for instance). The second step, here, is a simple Copy&Paste action of the text automatically generated from the ColorZilla web application - pay attention to set "rgb" value at the bottom of the text-box window. Paste this text into **CZGradDecod Component** and, finally, pass the RGB values and Grip positions in GradientGen Component that easily generates your gradient as shown on the web - _WYSIWYG (What You See Is What You Get)_.
+
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/08/ColorZilla.png" width="60%" height="60%">
+
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/08/CZtoRGB.png" width="60%" height="60%">
 
 
 
+### Dulcis in fundo! Just for Environmental Designers and Ladybug/Honeybee users ;)
 
+_At this point, and with my own tools, I thought: I want to generate the Ladybug Gradient colours library!_
 
+I decoded the Ladybug/Honeybee (LB/HB) code and extracted the RGB values so throughout GradientGen Component I have generated all 24 Gradients and finally added them to the Grasshopper gradient library. Now you can add LB/HB gradient simply load the **grasshopper_gradients.xml** into this folder: _**C:\Users\YourNAME\AppData\Roaming\Grasshopper**_
 
-Dulcis in fundo!
-Just for Environmental Designers and Ladybug/Honeybee users ;)
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/08/LB_Gradients.png" width="60%" height="60%">
 
-At this point, and with my own tools, I thought: I want to generate the Ladybug Gradient colours library!
-
-I decoded the Ladybug/Honeybee (LB/HB) code and extracted the RGB values so throughout GradientGen Component I have generated all 24 Gradients and finally added them to the Grasshopper gradient library. Now you can add LB/HB gradient simply load the grasshopper_gradients.xml into this folder: C:\Users\YourNAME\AppData\Roaming\Grasshopper
-
-[su_image_carousel source="media: 7109,7108" limit="1" controls_style="light" crop="16:9" columns="2" align="center" link="lightbox"]
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/08/LB-HB_showoff.png" width="60%" height="60%">
