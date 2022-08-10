@@ -1,1 +1,1 @@
-footer
+If you encounter any issues or failures, please let me know! ;)
