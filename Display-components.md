@@ -14,7 +14,7 @@ It allows the user to deconstruct partially the gradient component (only useful 
 _Surfing the web I found valid free gradient generators, why not use them to generate captivating colour gradients?_
 
 
-### Path A
+### Path A - HEXtoRGB
 **From this site:** [https://colordesigner.io/gradient-generator](https://colordesigner.io/gradient-generator)
 
 You can set up a custom colour and a custom number of grip points directly from your browser. The second step consists in converting HEX values to RGB so you can pass these values in GradientGen Component that easily generates your gradient as shown on the web - _WYSIWYG (What You See Is What You Get)_.
@@ -31,7 +31,7 @@ You can set up a custom colour and a custom number of grip points directly from 
 
 
 
-### Path B
+### Path B - CZGradDecod
 **From this site:** [https://www.colorzilla.com/gradient-editor/](https://www.colorzilla.com/gradient-editor/)
 
 You can set up custom colours and the number of grip points easily and in a very similar way you do it with a Grasshopper component (I mean sliding the grip pints, for instance). The second step, here, is a simple Copy&Paste action of the text automatically generated from the ColorZilla web application - pay attention to set "rgb" value at the bottom of the text-box window. Paste this text into **CZGradDecod Component** and, finally, pass the RGB values and Grip positions in GradientGen Component that easily generates your gradient as shown on the web - _WYSIWYG (What You See Is What You Get)_.
