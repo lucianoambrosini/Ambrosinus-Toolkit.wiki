@@ -59,3 +59,16 @@ I decoded the Ladybug/Honeybee (LB/HB) code and extracted the RGB values so thro
 <img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/08/LB-HB_showoff.png" width="60%" height="60%">
 
 **Copy&Paste the [XML Gradients Libraries](https://github.com/lucianoambrosini/Ambrosinus-Toolkit/tree/main/Display_components/XML%20gradient%20library) files in the folder indicated above**
+
+
+
+### Kelvin temperature to RGB value - KtempToRGB
+Convert Kelvin temperature to RGB value adding some extra info about the devices that can emit a specific value.
+
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/10/KtempToRGB.jpg" width="60%" height="60%">
+
+
+### Wavelength to RGB value - WlengthToRGB
+Convert the wavelength value in the light range from 380nm to 780nm to RGB value.
+
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/10/WlengthToRGB.jpg" width="60%" height="60%">
