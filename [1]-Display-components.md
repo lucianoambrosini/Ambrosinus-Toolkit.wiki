@@ -1,6 +1,6 @@
 **sub-category DISPLAY**
 
-<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/10/Display_comps_1.png" width="70%" height="70%">
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/10/Display_comps_1.png" width="90%" height="90%">
 
 
 ### GradientGen
