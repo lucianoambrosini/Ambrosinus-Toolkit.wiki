@@ -1,3 +1,8 @@
+**sub-category DISPLAY**
+
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/10/Display_comps_1.png" width="70%" height="70%">
+
+
 ### GradientGen
 It is a gradient generator that allows the user to setup custom colours (at left/right of the grips), custom grip points position, linear interpolation to make the colours transition smoother, lock option prevents Gradient component from editing, sliding the single RGB value of the custom gradient and finally, by baking action you can add your own gradient directly on the canvas.
 
@@ -14,17 +19,14 @@ It allows the user to deconstruct partially the gradient component (only useful 
 _Surfing the web I found valid free gradient generators, why not use them to generate captivating colour gradients?_
 
 
-### Path A - HEXtoRGB
+### Path A - HEXfromToRGB
 **From this site:** [https://colordesigner.io/gradient-generator](https://colordesigner.io/gradient-generator)
 
 You can set up a custom colour and a custom number of grip points directly from your browser. The second step consists in converting HEX values to RGB so you can pass these values in GradientGen Component that easily generates your gradient as shown on the web - _WYSIWYG (What You See Is What You Get)_.
 
 <img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/08/Colordesigner.png" width="60%" height="60%">
 
-<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/08/HEXtoRGB.png" width="60%" height="60%">
-
-
-**Install the [GradientGen.gha](https://github.com/lucianoambrosini/Ambrosinus-Toolkit/tree/main/Display_components) file in Grasshopper Libraries folder for using the components above in your personal projects.**
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/10/HEXfromToRGB.jpg" width="60%" height="60%">
 
 
 
@@ -40,8 +42,6 @@ You can set up custom colours and the number of grip points easily and in a very
 
 <img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/08/CZtoRGB.png" width="60%" height="60%">
 
-
-**Install the [GradientGen.gha](https://github.com/lucianoambrosini/Ambrosinus-Toolkit/tree/main/Display_components) file in Grasshopper Libraries folder for using the components above in your personal projects.**
 
 
 ### Dulcis in fundo! Just for Environmental Designers and Ladybug/Honeybee users ;)
