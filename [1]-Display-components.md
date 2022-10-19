@@ -1,4 +1,8 @@
-**sub-category DISPLAY**
+# Toolkit sub-category "Display"
+  Here you will find...Components from category: Ambrosinus // Sub-Category: Display
+<br>
+<br>
+<br>
 
 <img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/10/Display_comps_1.png" width="90%" height="90%">
 
