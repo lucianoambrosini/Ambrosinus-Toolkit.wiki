@@ -2,5 +2,5 @@
 <br>
 
 <div align="center">
-<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/11/logo_AL_bottle_WIKI-03.png" width="30%" height="30%">
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/11/ALL_comps-scaled.jpg" width="70%" height="70%">
 </div>
