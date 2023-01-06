@@ -40,9 +40,11 @@ ImageMask can generate PNG and JPG image mask simply drawing it inside Rhino ove
 <div align="center">
 <img src=" " width="70%" height="70%">
 </div>
+
 **Extra info:** 
 <br>
 **Video demo:** 
+
 <br>
 <br>
 <br>
