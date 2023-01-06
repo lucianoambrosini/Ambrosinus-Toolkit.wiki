@@ -13,8 +13,13 @@ ImageConv can read image file info and can convert images to these formats: Bmp,
 
 **Download**: currently they are included in Ambrosinus-Toolkit [since v1.1.2]
 
+<div align="center">
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/11/ImageConv_01.png" width="15%" height="15%">
+</div>
+
+<div align="center">
 <img src=" " width="70%" height="70%">
-<img src=" " width="70%" height="70%">
+</div>
 
 **Extra info:** 
 <br>
@@ -28,9 +33,13 @@ ImageMask can generate PNG and JPG image mask simply drawing it inside Rhino ove
 
 **Download**: currently they are included in Ambrosinus-Toolkit [since v1.1.2]
 
-<img src=" " width="70%" height="70%">
-<img src=" " width="70%" height="70%">
+<div align="center">
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/11/ImageMask_01.png" width="15%" height="15%">
+</div>
 
+<div align="center">
+<img src=" " width="70%" height="70%">
+</div>
 **Extra info:** 
 <br>
 **Video demo:** 
