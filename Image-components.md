@@ -82,3 +82,22 @@ https://bit.ly/StabilityAI-insideGrasshopperADV
 <br>
 **Video demo:** 
 https://youtu.be/1VXe-R44nuw
+
+<br>
+<br>
+<br>
+
+### SeeOut
+Can slide the image file path Output by a "SeqID" slider or just see the latest file path generated from OpenAI or StabilityAI GH component.
+
+**Download**: currently they are included in Ambrosinus-Toolkit [since v1.1.6]
+
+<div align="center">
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2023/02/LA_SeeOut_comp_01.png" width="15%" height="15%">
+</div>
+
+**Extra info:** 
+https://
+<br>
+**Video demo:** 
+https://
