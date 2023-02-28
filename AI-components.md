@@ -4,6 +4,20 @@
 <br>
 <br>
 
+### DPTto3D-GH
+This component runs the DPT process to calculate the monocular depth estimation of the image source. It also can generate PointCloud coordinates stored in a PLY file and a 3D preview of the PoinCloud or of the mesh object.
+
+Download: https://github.com/lucianoambrosini/Ambrosinus-Toolkit/tree/main/AI_components/DPT-tools
+
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2023/02/DPTto3D_dept_PC_01.jpg" width="70%" height="70%">
+
+Extra info:
+<br>
+Video demo #08: 
+<br>
+<br>
+<br>
+
 ### StabilityAI_StableDiffusion_GH
 Stable Diffusion inside Grasshopper with Python and Stability AI library from DreamStudio
 
