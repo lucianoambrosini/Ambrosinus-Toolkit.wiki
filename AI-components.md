@@ -11,9 +11,9 @@ Download: https://github.com/lucianoambrosini/Ambrosinus-Toolkit/tree/main/AI_co
 
 <img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2023/02/DPTto3D_dept_PC_01.jpg" width="70%" height="70%">
 
-Extra info:
+Extra info: https://bit.ly/LA-WYSIWYTfromDPTto3D
 <br>
-Video demo #08: 
+Video demo #08: https://youtu.be/IzLwI8sw-LU
 <br>
 <br>
 <br>
