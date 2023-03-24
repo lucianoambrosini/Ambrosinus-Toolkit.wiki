@@ -7,6 +7,9 @@
 ### AI as rendering engine (Stable Diffusion and ControlNET neural network run locally)
 These are a set of components under development and are able to run Stable Diffusion and ControlNET locally (thanks to AUTOMATIC1111). The first two components developed are *LaunchSD_loc* and *AIeNG_loc*.
 
+⚠️**Important Run Rhino as Administrator!** *Each session needs to run firstly the LAunchSD_loc component to establish a live connection between the Stable Diffusion engine and the Grasshopper components.*
+<br>
+
 **Download:** [file demo](https://github.com/lucianoambrosini/Ambrosinus-Toolkit/tree/main/AI_components/SD_ControlNET_locally) 
 
 <img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2023/03/def_test_02.jpg" width="70%" height="70%">
