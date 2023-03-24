@@ -4,6 +4,20 @@
 <br>
 <br>
 
+### AI as rendering engine (Stable Diffusion and ControlNET neural network run locally)
+These are a set of components under development and are able to run SD and CN locally. The first two components developed are *LaunchSD_loc* and *AIeNG_loc*.
+
+Download file demo: 
+
+<img src="" width="70%" height="70%">
+
+Extra info: 
+<br>
+Video demo #09: 
+<br>
+<br>
+<br>
+
 ### DPTto3D-GH
 This component runs the DPT process to calculate the monocular depth estimation of the image source. It also can generate PointCloud coordinates stored in a PLY file and a 3D preview of the PoinCloud or of the mesh object.
 
