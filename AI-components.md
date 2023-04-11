@@ -12,11 +12,13 @@ These are a set of components under development and are able to run Stable Diffu
 
 **Download:** [file demo](https://github.com/lucianoambrosini/Ambrosinus-Toolkit/tree/main/AI_components/SD_ControlNET_locally) 
 
-<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2023/03/def_test_02.jpg" width="70%" height="70%">
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2023/03/def_test_01.jpg" width="70%" height="70%">
 
 **Extra info:** https://bit.ly/SDandCNinsideGH
 <br>
 **Video demo #08:** https://youtu.be/D5UbDOOlm98
+<br>
+**Video demo #09:** https://youtu.be/yA1JZZZJs6A
 <br>
 <br>
 <br>
