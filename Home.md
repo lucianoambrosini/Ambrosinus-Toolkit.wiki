@@ -2,5 +2,5 @@
 <br>
 
 <div align="center">
-<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/11/ALL_comps_08.jpg" width="70%" height="70%">
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2023/04/ALL_comps_09.jpg" width="70%" height="70%">
 </div>
