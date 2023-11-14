@@ -1,1 +1,76 @@
-WIP...
+# Toolkit sub-category "Manage"
+  Here you will find...Components from category: Ambrosinus // Sub-Category: Manage
+<br>
+<br>
+<br>
+
+### DirOpen
+Can simply open a full path directory
+
+**Download**: currently it is included in Ambrosinus-Toolkit [since v1.2.1]
+
+<div align="center">
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2023/04/openDir_comp_01.png" width="15%" height="15%">
+</div>
+
+<br>
+<br>
+<br>
+
+### WireX
+Smart multiple wire connector/disconnector. This component lets the user select one or more components and establish how to connect a specific input/output parameter to a dummy Data component. Pressing the "Clean" button" removes all the "dummy" components from Canvas. 
+
+**Download**: currently it is included in Ambrosinus-Toolkit [since v1.2.5]
+
+<div align="center">
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2023/11/WireX_comp_01.png" width="15%" height="15%">
+</div>
+
+**Extra info:** 
+[Full article](https://bit.ly/WireX-GHsmartConnectorDisconnector)
+<br>
+
+**Video demo:** 
+<br>
+<br>
+<br>
+
+### SaveGradientLib
+Save the Grasshopper Gradient library inside the Grasshopper Settings folder as a grasshopper_gradients.xml file 
+
+**Download**: currently it is included in Ambrosinus-Toolkit [since v1.2.5]
+
+<div align="center">
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2023/11/SaveGradLib_comp_01.png" width="15%" height="15%">
+</div>
+
+**Extra info:** 
+[Full article](https://bit.ly/GHgradientsManagement)
+<br>
+
+**Video demo:** 
+<br>
+<br>
+<br>
+
+
+### SwitchGradientLib
+Now the user can switch among different Grasshopper gradient palettes stored in the Grasshopper Settings folder. 
+
+**Download**: currently it is included in Ambrosinus-Toolkit [since v1.2.5]
+
+<div align="center">
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2023/11/SwitchGradLib_comp_01.png" width="15%" height="15%">
+</div>
+
+**Extra info:** 
+[Full article](https://bit.ly/GHgradientsManagement)
+<br>
+
+**Video demo:** 
+<br>
+<br>
+<br>
+
+<br>
+<br>
