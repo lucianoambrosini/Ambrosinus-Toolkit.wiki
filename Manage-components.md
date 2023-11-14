@@ -10,7 +10,7 @@ Can simply open a full path directory
 **Download**: currently it is included in Ambrosinus-Toolkit [since v1.2.1]
 
 <div align="center">
-<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2023/04/openDir_comp_01.png" width="15%" height="15%">
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2023/04/openDir_comp_01.png" width="12%" height="12%">
 </div>
 
 <br>
