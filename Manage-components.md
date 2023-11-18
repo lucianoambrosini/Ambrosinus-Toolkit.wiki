@@ -30,7 +30,7 @@ Smart multiple wire connector/disconnector. This component lets the user select 
 [Full article](https://bit.ly/WireX-GHsmartConnectorDisconnector)
 <br>
 
-**Video demo:** 
+**Video demo:** https://youtu.be/U577WD0h63Y 
 <br>
 <br>
 <br>
@@ -48,7 +48,7 @@ Save the Grasshopper Gradient library inside the Grasshopper Settings folder as 
 [Full article](https://bit.ly/GHgradientsManagement)
 <br>
 
-**Video demo:** 
+**Video demo:** https://youtu.be/hBBDGSm-REs
 <br>
 <br>
 <br>
@@ -67,7 +67,7 @@ Now the user can switch among different Grasshopper gradient palettes stored in 
 [Full article](https://bit.ly/GHgradientsManagement)
 <br>
 
-**Video demo:** 
+**Video demo:** https://youtu.be/hBBDGSm-REs 
 <br>
 <br>
 <br>
