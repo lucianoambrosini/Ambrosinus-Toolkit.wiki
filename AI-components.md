@@ -13,6 +13,9 @@ These are a set of components under development and are able to run Stable Diffu
 **Download:** [file demo](https://github.com/lucianoambrosini/Ambrosinus-Toolkit/tree/main/AI_components/SD_ControlNET_locally) 
 
 <img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2023/03/def_test_01.jpg" width="70%" height="70%">
+<br>
+
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2024/01/AIvariation_demo_03.jpg" width="70%" height="70%">
 
 **Extra info:** https://bit.ly/SDandCNinsideGH
 <br>
@@ -98,3 +101,20 @@ This ghuser component can execute the requesting process for OpenAI "text comple
 **Video demo Ask to OpenAI (Completion mode):** https://youtu.be/A5ReBxqf_SI
 <br>
 **Video demo Ask to OpenAI for code (GPT-3 model):** https://youtu.be/NU3ILLuBl3g
+
+<br>
+<br>
+
+### Meshy.AI features through "MeshyReq" and "MeshyRet"
+This ghuser component can execute the requesting process for [Meshy.ai](https://www.meshy.ai/) "Text-to-3D", "ImageTo3D" and "Text-to-Texture" processes. This AI capability allows designer/users to empower content creators to effortlessly turn text and images into captivating 3D assets in under a minute.
+
+**Download:** https://github.com/lucianoambrosini/Ambrosinus-Toolkit/tree/main/AI_components/MeshyAI_GH
+
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2024/01/meshy_TextTo3D_demo_01.jpg" width="70%" height="70%">
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2024/01/meshy_ImgTo3D_demo_01.jpg" width="70%" height="70%">
+
+**Extra info MeshyReq and MeshyRet:** WIP
+<br>
+**Video demo Meshy.AI Textto3D:** https://youtu.be/WhHp3nC5NoE
+<br>
+**Video demo Meshy.AI Imageto3D:** https://youtu.be/Og-bkj7wq5A
