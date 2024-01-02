@@ -101,3 +101,22 @@ https://
 <br>
 **Video demo:** 
 https://
+
+<br>
+<br>
+<br>
+
+### Base64ToBitmap
+Can convert from Bitmap to Base64 string and back an image file.
+
+**Download**: currently they are included in Ambrosinus-Toolkit [since v1.2.6]
+
+<div align="center">
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2024/01/B64toBMP_comp_01.png" width="15%" height="15%">
+</div>
+
+**Extra info:** 
+https://bit.ly/GitHub-AlkemycKaballahV1files
+<br>
+**Video demo:** 
+https://youtu.be/nChyRWKOOLs
