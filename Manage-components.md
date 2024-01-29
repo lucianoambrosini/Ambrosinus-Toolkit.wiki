@@ -72,5 +72,21 @@ Now the user can switch among different Grasshopper gradient palettes stored in 
 <br>
 <br>
 
+
+### SetCanvas (light version)
+This component has been available since **Ambrosinus-Toolkit v1.2.7** – it is a light version, so you can set up the main aesthetics features of your canvas and components with custom colours and then revert everything by reinstating the Grasshopper default values.
+
+**Download**: currently it is included in Ambrosinus-Toolkit [since v1.2.5]
+
+<div align="center">
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2024/01/SetCanvasComp_01.png" width="15%" height="15%">
+</div>
+
+**Extra info:** 
+[Full article](https://ambrosinus.altervista.org/blog/set-gh-canvas-light)
+<br>
+
+**Video demo:** https://youtu.be/aX0Y9CjB28A
+
 <br>
 <br>
