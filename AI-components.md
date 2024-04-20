@@ -24,6 +24,18 @@ These are a set of components under development and are able to run Stable Diffu
 **Video demo #09:** https://youtu.be/yA1JZZZJs6A
 <br>
 <br>
+
+## Outpainting
+<div align="center">
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2024/04/AIoutpaint_demo_02.jpg" width="70%" height="70%">
+</div>
+
+**Extra info:** https://bit.ly/SDandCNinsideGH
+<br>
+**Video demo #19:** https://youtu.be/T10P2nOAwIY
+
+<br>
+<br>
 <br>
 
 ### MeshyAI (text to 3D, image to 3D and text to texture)
