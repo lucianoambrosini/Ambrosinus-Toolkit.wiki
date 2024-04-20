@@ -8,6 +8,16 @@
 <br>
 <br>
 
+### ViewCapture (upd #2)
+ViewCapture (updated in the ATk v1.2.8) can save your viewport as a screenshot, resize the image by setting up a scale factor, choose file format (JPG/PNG) and save the viewport as a Rhino-named view.
+
+<div align="center">
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2024/04/SaveViewport_upd2_01.png" width="15%" height="15%">
+</div>
+<br>
+<br>
+<br>
+
 ### ImageConv
 ImageConv can read image file info and can convert images to these formats: Bmp, Emf, Exif, Gif, Icon, Jpeg, MemoryBmp, Png, Tiff, Wmf
 
