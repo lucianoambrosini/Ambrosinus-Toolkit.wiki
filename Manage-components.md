@@ -4,6 +4,21 @@
 <br>
 <br>
 
+### ValueListPopulator
+Can simply auto-populate a grasshopper value list component with a keys list and items list. You can add quotes to the latter ones.
+**Download**: currently it is included in Ambrosinus-Toolkit [since v1.2.9]
+
+<div align="center">
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2024/05/vl_comp_01.png" width="12%" height="12%">
+</div>
+
+**Extra info:** 
+[Full article](https://ambrosinus.altervista.org/blog/atk-v1-2-9-fix-and-small-updates/)
+
+<br>
+<br>
+<br>
+
 ### DirOpen
 Can simply open a full path directory
 
