@@ -25,7 +25,7 @@ These are a set of components under development and are able to run Stable Diffu
 <br>
 <br>
 
-## Outpainting
+### Outpainting
 <div align="center">
 <img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2024/04/AIoutpaint_demo_02.jpg" width="70%" height="70%">
 </div>
