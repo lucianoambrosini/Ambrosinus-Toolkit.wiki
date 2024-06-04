@@ -65,6 +65,23 @@ Download: https://github.com/lucianoambrosini/Ambrosinus-Toolkit/tree/main/AI_co
 <br>
 <br>
 
+### DPTSemSeg-GH
+
+This component runs the DPT process to perform the semantic segmentation analysis over an image or a set of images. It also can generate Image segmentation ovelayered on the BaseIMG, the segmented mask and it generates a TXT file within all the data extracted from the image/s.
+<br>
+
+<div align="center">
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2024/06/DPTSemSeg_demo_01.jpg" width="70%" height="70%">
+</div>
+
+**Extra info:** 
+<br>
+
+**Video demo #20:** 
+<br>
+<br>
+<br>
+
 ### StabilityAI_StableDiffusion_GH
 Stable Diffusion inside Grasshopper with Python and Stability AI library from DreamStudio
 
