@@ -70,14 +70,14 @@ Download: https://github.com/lucianoambrosini/Ambrosinus-Toolkit/tree/main/AI_co
 This component runs the DPT process to perform the semantic segmentation analysis over an image or a set of images. It also can generate Image segmentation ovelayered on the BaseIMG, the segmented mask and it generates a TXT file within all the data extracted from the image/s.
 <br>
 
-<div align="center">
+<div align="left">
 <img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2024/06/DPTSemSeg_demo_01.jpg" width="70%" height="70%">
 </div>
 
-**Extra info:** 
+**Extra info:** https://bit.ly/SemanticSegmentationGH
 <br>
 
-**Video demo #20:** 
+**Video demo #20:** https://youtu.be/t3ztM7b8I48
 <br>
 <br>
 <br>
