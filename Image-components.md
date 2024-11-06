@@ -130,3 +130,22 @@ https://bit.ly/GitHub-AlkemycKaballahV1files
 <br>
 **Video demo:** 
 https://youtu.be/nChyRWKOOLs
+
+<br>
+<br>
+<br>
+
+### ATk Image Preview
+Display image over Grasshopper canvas. It can be scaled and provides Info message about the image.
+
+**Download**: currently it has been included in Ambrosinus-Toolkit [since v1.3.0]
+
+<div align="center">
+<img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2024/11/ATk-Img_Preview_01.png" width="40%" height="40%">
+</div>
+
+**Extra info:** 
+https://bit.ly/ATk130FixUpd
+<br>
+**Video demo:** 
+https://youtu.be/utjXN1YnMas
