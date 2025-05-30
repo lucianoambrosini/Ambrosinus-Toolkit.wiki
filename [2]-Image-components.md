@@ -27,9 +27,6 @@ ImageConv can read image file info and can convert images to these formats: Bmp,
 <img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/11/ImageConv_01.png" width="15%" height="15%">
 </div>
 
-<div align="center">
-<img src=" " width="70%" height="70%">
-</div>
 
 **Extra info:** 
 <br>
@@ -47,9 +44,6 @@ ImageMask can generate PNG and JPG image mask simply drawing it inside Rhino ove
 <img src="https://ambrosinus.altervista.org/blog/wp-content/uploads/2022/11/ImageMask_01.png" width="15%" height="15%">
 </div>
 
-<div align="center">
-<img src=" " width="70%" height="70%">
-</div>
 
 **Extra info:** 
 <br>
